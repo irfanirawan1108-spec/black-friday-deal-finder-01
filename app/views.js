@@ -63,9 +63,16 @@ ${empty}
 <p class="fineprint">${esc(CHECKED_NOTE)}</p>`;
 }
 
-export function detailView(deal) {
+export function detailView(deal, related) {
   const pct = discountPct(deal);
   const saved = savedAmount(deal);
+  const relatedBlock = related && related.length
+    ? `
+  <h3>More ${esc(deal.category.toLowerCase())} deals</h3>
+  <section class="grid grid-related">
+${related.map(dealCard).join("\n")}
+  </section>`
+    : "";
   return `
 <section class="detail">
   <p><a class="back" href="#/">← Back to all deals</a></p>
@@ -90,5 +97,6 @@ export function detailView(deal) {
     Reported by <a href="${esc(deal.sourceUrl)}" target="_blank" rel="noopener">${esc(deal.source)}</a>.
     Prices change fast — confirm at the store before you pay.</p>
   <p><a class="card-cta cta-big" href="${esc(deal.url)}" target="_blank" rel="noopener">View at ${esc(deal.store)} →</a></p>
+${relatedBlock}
 </section>`;
 }

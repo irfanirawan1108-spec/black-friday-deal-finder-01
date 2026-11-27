@@ -49,7 +49,10 @@ function render() {
   if (match) {
     const deal = DEALS.find((d) => d.id === match[1]);
     if (deal) {
-      root.innerHTML = detailView(deal);
+      const related = DEALS.filter((d) => d.category === deal.category && d.id !== deal.id)
+        .sort((a, b) => b.sale - a.sale)
+        .slice(0, 3);
+      root.innerHTML = detailView(deal, related);
       document.getElementById("controls").hidden = true;
       window.scrollTo(0, 0);
       return;
