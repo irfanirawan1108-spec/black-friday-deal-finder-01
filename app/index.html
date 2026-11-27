@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026 — real deals, checked today</title>
+<meta name="description" content="33 real Black Friday and Cyber Monday deals, checked on November 27, 2026 at Amazon, Best Buy, Walmart and Target — with an honest verdict on each one.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY · NOVEMBER 27, 2026 · CYBER MONDAY NOV 30</p>
+  <h1>Black Friday Deal Finder</h1>
+  <p class="lede">Real deals, checked today — each with its store, sale price, usual price
+    and an honest verdict on whether it is really a deal. No inflated “was”
+    prices, no placeholders.</p>
+  <dl class="stats">
+    <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+    <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+    <div><dt>Biggest cut</dt><dd id="stat-max">–</dd></div>
+    <div><dt>New lows</dt><dd id="stat-newlow">–</dd></div>
+    <div><dt>Checked</dt><dd id="stat-checked">–</dd></div>
+  </dl>
+</header>
+
+<main>
+  <section class="controls" id="controls" aria-label="Search and filter deals">
+    <div class="control">
+      <label for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “mixer”…">
+    </div>
+    <div class="control">
+      <label for="category">Category</label>
+      <select id="category"></select>
+    </div>
+    <div class="control">
+      <label for="store">Store</label>
+      <select id="store"></select>
+    </div>
+    <div class="control">
+      <label for="min-discount">Min. discount</label>
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </div>
+    <div class="control">
+      <label for="sort">Sort by</label>
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saved">Biggest $ saving</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </div>
+    <div class="control control-button">
+      <button id="clear-filters" type="button">Clear filters</button>
+    </div>
+  </section>
+
+  <div id="app" aria-live="polite"></div>
+</main>
+
+<footer>
+  <h2>How the verdicts work</h2>
+  <ul class="legend">
+    <li><span class="pill verdict-new-low">NEW LOW</span> — reported as the lowest price ever for that item.</li>
+    <li><span class="pill verdict-strong">STRONG DEAL</span> — a real cut of 25% or more off the store's usual price.</li>
+    <li><span class="pill verdict-routine">ROUTINE SALE</span> — a small cut under 25%. Listed honestly, not hyped.</li>
+  </ul>
+  <p>Every deal names the store, the sale price, the usual price, when the price
+    was checked and the source that reported it. “Usual price” is the store's own
+    usual or comparable price for the same item. Deals run through Cyber Monday,
+    November 30, 2026 — prices change fast, so confirm at the store before you pay.</p>
+  <p class="credit">Built for the make.fun Black Friday Deal Finder bounty. Prices checked
+    November 27, 2026. This site is not affiliated with Amazon, Best Buy, Walmart
+    or Target, and store names are used only to say where each deal was found.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
